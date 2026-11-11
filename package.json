@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-no-arrow-this",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": "went.out@gmail.com",
   "description": "ESLint rule plugin 4 warning \"this\" keyword inside of arrow functions",
   "main": "dist/index.js",
@@ -9,8 +9,7 @@
     "prepack": "npm run build",
     "lint": "eslint src/ test/ example/",
     "test": "mocha && echo 'NOW let me show an Example!' && npm run example",
-    "example": "node example/index.js",
-    "postinstall": "npm run build"
+    "example": "node example/index.js"
   },
   "repository": {
     "type": "git",
@@ -48,6 +47,6 @@
   },
   "devDependencies": {
     "eslint": "^9.39.5",
-    "mocha": "^11.2.0"
+    "mocha": "^11.8.0"
   }
 }
